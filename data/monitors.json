@@ -42,5 +42,9 @@
   "NoBG_Worker": {
     "url": "https://itskdhere-nobg-worker.hf.space",
     "interval": 14400
+  },
+  "PwnSim": {
+    "url": "https://pwnsim.onrender.com",
+    "interval": 600
   }
 }
